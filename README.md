@@ -1,4 +1,4 @@
-# Multilingual Tesseract Document Reader
+# Multilingual Intelligent Document Processing & NLP Pipeline
 
 Working image and PDF OCR with local translation, summarization and reproducible evaluation.
 
